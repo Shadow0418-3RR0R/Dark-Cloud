@@ -1,0 +1,33 @@
+pandem raptor seb:221  fek:10/8   gyorsulás:10/5  irányithatóság:10/6
+4k
+
+
+senna seb:220  fek:10/10   gyorsulás:10/9  irányithatóság:10/10
+6k
+
+
+
+Demonhawkk seb:249  fek:10/5   gyorsulás:10/4  irányithatóság:10/6
+5k
+
+
+bugatti chiron seb:280  fek:10/10   gyorsulás:10/8  irányithatóság:10/10
+6k
+
+
+Nissan Skyline Gtr R34 seb:280  fek:10/3   gyorsulás:10/3  irányithatóság:10/12 DRIFT
+3k
+
+
+Subaru BRZ seb:250  fek:10/9   gyorsulás:10/10  irányithatóság:10/9
+4k
+
+
+
+Mustang seb:270  fek:10/7   gyorsulás:10/10  irányithatóság:10/8
+6k
+
+
+Toyota Supra MK4 seb:271  fek:10/5   gyorsulás:10/7  irányithatóság:10/6
+4k
+
